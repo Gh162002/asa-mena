@@ -372,7 +372,7 @@ L'information fait partie de la capacité des communautés à trouver de la nour
     titre: "Liste des produits du Comité de la sécurité alimentaire mondiale (CFS)",
     date: "2026-12-01",
     lieu: "Rome, Italie — Siège de la FAO",
-    categorie: "Publication",
+    categorie: "Consultation",
     langue: "ar,fr",
     thematiques: "Gouvernance alimentaire mondiale, Droit à l'alimentation, Politiques publiques, Plaidoyer",
     pdfUrl: "/activites/liste-produits-cfs.pdf",

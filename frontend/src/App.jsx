@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import ScrollToTop from './components/ScrollToTop';
 import Accueil from './pages/Accueil';
 import APropos from './pages/APropos';
 import GroupesTravail, { GroupeDetail } from './pages/GroupesTravail';
@@ -12,6 +13,7 @@ import Contact from './pages/Contact';
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Navbar />
       <main>
         <Routes>
