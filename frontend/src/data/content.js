@@ -608,6 +608,46 @@ Les zrayeb n'ont pas besoin d'être transformés en symbole parfait d'une harmon
       "Document de référence diffusé aux membres de l'Alliance en appui aux travaux des groupes et aux interventions dans les espaces internationaux.",
     contenuComplet: null,
   },
+  {
+    id: 16,
+    titre: "لجنة الأمن الغذائي العالمي: التاريخ والإصلاح والرهانات — من 1974 إلى إصلاح 2009",
+    date: "2026-11-20",
+    lieu: "Rome, Italie — Cadre international",
+    categorie: "Publication",
+    langue: "ar",
+    groupesImpliques: "Alliance pour la Souveraineté Alimentaire MENA",
+    thematiques: "Gouvernance alimentaire mondiale, CFS, Histoire institutionnelle, Réforme de 2009, Plaidoyer international",
+    pdfUrl: "/activites/historique-csa-reforme-2009-ar.pdf",
+    description:
+      "عرض تلخيصي بالعربية (نوفمبر 2026) حول المعالم التاريخية والمؤسسية للجنة الأمن الغذائي العالمي (CSA/CFS)، من إنشائها في سبعينيات القرن الماضي إلى المنصة المُصلَحة عام 2009. " +
+      "Présentation synthétique en arabe consacrée à l'histoire institutionnelle du Comité de la sécurité alimentaire mondiale (CFS) : création en 1974-1975 à la suite de la Conférence mondiale de l'alimentation, fonctionnements intergouvernementaux des années 1980-1990, crise alimentaire mondiale de 2007-2008 et son impact sur la gouvernance, puis la réforme institutionnelle et politique de 2009 qui a fait du CFS une plateforme plus ouverte, inclusive et fondée sur les connaissances. " +
+      "Le document explique le rôle de la FAO comme hôte, la place des États membres et la participation de la société civile selon des arrangements spécifiques.",
+    contexte:
+      "La crise des prix alimentaires de 2007-2008 a révélé les limites d'une gouvernance mondiale fragmentée et l'insuffisance de la coordination internationale. Les mouvements sociaux ont alors exigé une gouvernance plus démocratique, inclusive et ancrée dans les réalités régionales, ce qui a conduit à la réforme de 2009 et à la création de la mécanisme de la société civile en 2010.",
+    resultats:
+      "Document de 11 pages publié en arabe, diffusé auprès des membres de l'Alliance pour renforcer leur compréhension des espaces de gouvernance alimentaire mondiale où se mène le plaidoyer international.",
+    contenuComplet: null,
+  },
+  {
+    id: 17,
+    titre: "آلية المجتمع المدني والشعوب الأصلية (CSIPM) وعلاقتها بلجنة الأمن الغذائي العالمي",
+    date: "2026-11-20",
+    lieu: "Rome, Italie — Cadre international",
+    categorie: "Publication",
+    langue: "ar",
+    groupesImpliques: "Alliance pour la Souveraineté Alimentaire MENA",
+    thematiques: "Gouvernance alimentaire mondiale, CSIPM, Participation de la société civile, Peuples autochtones, Plaidoyer international",
+    pdfUrl: "/activites/csipm-presentation-ar.pdf",
+    description:
+      "عرض بالعربية حول آلية المجتمع المدني والشعوب الأصلية (CSIPM) وعلاقتها بلجنة الأمن الغذائي العالمي (CFS). " +
+      "Présentation en arabe de la mécanisme de la société civile et des peuples autochtones (CSIPM), partie intégrante et indépendante du Comité de la sécurité alimentaire mondiale depuis la réforme de 2009. " +
+      "Fondée en 2010, la mécanisme est le plus grand espace international réunissant les organisations de la société civile œuvrant à l'élimination de l'insécurité alimentaire et de la malnutrition. Le document détaille sa gouvernance, ses 4 sièges au sein de l'équipe consultative du CFS, l'appui de la FAO à son secrétariat et ses mécanismes de participation (facilitation, délégations, groupes de travail), ainsi que le rôle du Groupe d'experts de haut niveau (HLPE).",
+    contexte:
+      "Cette présentation accompagne les organisations membres de l'Alliance dans leur participation aux processus politiques du CFS via le CSIPM, espace par lequel les positions de la société civile de la région MENA sont portées dans les sessions annuelles à Rome.",
+    resultats:
+      "Document de 17 pages publié en arabe, utilisé comme support de renforcement des capacités pour la participation effective de l'Alliance aux mécanismes de gouvernance alimentaire mondiale.",
+    contenuComplet: null,
+  },
 ];
 
 export const activitesTypes = [
