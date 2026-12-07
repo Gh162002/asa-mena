@@ -372,25 +372,6 @@ L'information fait partie de la capacité des communautés à trouver de la nour
     contenuComplet: null,
   },
   {
-    id: 7,
-    titre: "Liste des produits du Comité de la sécurité alimentaire mondiale (CFS)",
-    date: "2026-12-01",
-    lieu: "Rome, Italie — Siège de la FAO",
-    categorie: "Consultation",
-    langue: "ar,fr",
-    thematiques: "Gouvernance alimentaire mondiale, Droit à l'alimentation, Politiques publiques, Plaidoyer",
-    pdfUrl: "/activites/liste-produits-cfs.pdf",
-    description:
-      "Document de référence présentant l'ensemble des produits du Comité de la sécurité alimentaire mondiale (CFS) : recommandations politiques (PR), lignes directrices volontaires (VGGT, RtF, VGFSyN, VGGEWGE), principes pour un investissement responsable (RAI) et cadres d'action (FFA). " +
-      "Cette liste, disponible en arabe et en français, constitue un outil essentiel de plaidoyer pour les organisations de la société civile de la région MENA engagées dans les négociations internationales sur les systèmes alimentaires.",
-    contexte:
-      "Le CFS est la plateforme internationale la plus inclusive en matière de sécurité alimentaire et de nutrition, réunissant gouvernements, société civile, peuples autochtones et secteur privé. " +
-      "Ses produits — négociés et adoptés par consensus — servent de références pour les politiques nationales et régionales. L'Alliance met cette liste à disposition de ses membres et alliés pour faciliter leur mobilisation dans les processus de plaidoyer relatifs à la gouvernance des systèmes alimentaires.",
-    resultats:
-      "Liste bilingue (arabe/français) des produits CFS diffusée aux membres et alliés de l'Alliance. Outil de référence pour préparer les interventions dans les espaces de plaidoyer internationaux et nationaux.",
-    contenuComplet: null,
-  },
-  {
     id: 8,
     titre: "Journée de l'Agriculture Tunisienne — Déclaration du 12 mai 2026",
     date: "2026-05-12",
