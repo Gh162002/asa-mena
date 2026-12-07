@@ -544,6 +544,66 @@ Les zrayeb n'ont pas besoin d'être transformés en symbole parfait d'une harmon
 *Spécialiste de l'écotourisme et militante pour la préservation du patrimoine naturel et immatériel*
 *Alliance pour la Souveraineté Alimentaire MENA — Groupe Pêche*`,
   },
+  {
+    id: 13,
+    titre: "الحماية الاجتماعية لأغراض الأمن الغذائي والتغذية — عمال الفلاحة بواحات الجريد (توزر)",
+    date: "2026-12-01",
+    lieu: "Tozeur — Oasis du Jerid, Tunisie",
+    categorie: "Recherche",
+    langue: "ar",
+    groupesImpliques: "Groupe Syndicalistes et Petits Agriculteurs ASA-MENA",
+    groupeSlug: "syndicalistes",
+    thematiques: "Sécurité alimentaire, Protection sociale, Droits des travailleurs agricoles, Oasis, Tunisie",
+    pdfUrl: "/activites/protection-sociale-securite-alimentaire-tozeur-ar.pdf",
+    description:
+      "دراسة باللغة العربية حول الحماية الاجتماعية لأغراض الأمن الغذائي والتغذية للعاملين في القطاع الفلاحي بواحة الجريد من ولاية توزر. " +
+      "Étude en arabe consacrée à la protection sociale des travailleurs agricoles des oasis du Jerid (gouvernorat de Tozeur) : saisonnalité du travail de la récolte des dattes, système de la khemassa, faiblesse du taux de couverture sociale (52,2 % contre 65,6 % au niveau national) et pauvreté (14,6 %). " +
+      "Le rapport passe en revue le cadre législatif tunisien (CNSS, loi de 2024 sur les travailleuses agricoles, fonds de protection sociale des travailleurs agricoles — loi de finances 2025) et formule des perspectives alignées sur les recommandations du Comité de la sécurité alimentaire mondiale (CFS) sur les filets et régimes de protection sociale au service du droit à l'alimentation.",
+    contexte:
+      "L'étude part du constat d'une dépendance céréalière de la Tunisie proche de la moitié de ses besoins, aggravée par la volatilité des marchés mondiaux et le stress hydrique. Dans ce contexte, la transformation de la sécurité alimentaire vers la souveraineté alimentaire passe par le soutien aux petits agriculteurs et l'élargissement de la couverture sociale de la main-d'œuvre agricole, particulièrement fragile dans les oasis de Tozeur.",
+    resultats:
+      "Rapport publié en arabe (10 pages). Diffusé au sein des réseaux de l'Alliance et auprès des organisations syndicales et paysannes tunisiennes.",
+    contenuComplet: null,
+  },
+  {
+    id: 14,
+    titre: "Petit exploitant et son importance pour une agriculture saine et durable — Contribution à la consultation du CSA/CFS",
+    date: "2026-11-15",
+    lieu: "Tunisie / Région MENA",
+    categorie: "Plaidoyer",
+    langue: "fr",
+    groupesImpliques: "Groupe Syndicalistes et Petits Agriculteurs ASA-MENA",
+    groupeSlug: "syndicalistes",
+    thematiques: "Petits exploitants, Sécurité alimentaire, Investissements agricoles, Souveraineté alimentaire, Filières oléicole et céréalière",
+    pdfUrl: "/activites/petit-exploitant-tunisie-cfs.pdf",
+    description:
+      "Contribution de l'ASA-MENA à la consultation du Comité de la sécurité alimentaire mondiale (CSA/CFS) sur le thème « Les petits exploitants en Tunisie et comment leur donner plus d'importance dans le secteur agricole ». " +
+      "Le document montre que les exploitations de moins de 5 hectares constituent le socle de la sécurité alimentaire, de l'emploi rural et de la préservation des écosystènes (oléiculture, céréaliculture, maraîchage), et que les petits producteurs sont eux-mêmes leurs premiers investisseurs — à l'instar des recommandations du CFS (sessions 2011 et 2013). " +
+      "Trois priorités sont formulées : la reconnaissance juridique du statut du petit exploitant, des mécanismes financiers inclusifs et des infrastructures publiques de proximité, et la structuration de l'action collective (coopératives, SMSA, GDA).",
+    contexte:
+      "Le potentiel des petits exploitants est bridé par le morcellement foncier, le stress hydrique aigu, la difficulté d'accès au crédit formel et leur faible poids dans les chaînes de valeur. La contribution s'appuie sur deux références du CFS : « Comment accroître la sécurité alimentaire et les investissements agricoles favorables aux petits exploitants » (2011) et « Investir dans la petite agriculture en faveur de la sécurité alimentaire et de la nutrition » (2013).",
+    resultats:
+      "Contribution soumise au CFS dans le cadre de la consultation de la société civile. Elle inclut des études de cas sur l'irrigation localisée (économie d'eau de 30 à 45 %) et sur les dynamiques collectives SMSA/GDA de valorisation des chaînes de valeur locales.",
+    contenuComplet: null,
+  },
+  {
+    id: 15,
+    titre: "Liste des produits du Comité de la sécurité alimentaire mondiale (CFS)",
+    date: "2026-12-01",
+    lieu: "Rome, Italie — Siège de la FAO (cadre mondial)",
+    categorie: "Publication",
+    langue: "fr",
+    groupesImpliques: "Alliance pour la Souveraineté Alimentaire MENA",
+    thematiques: "Gouvernance alimentaire mondiale, Lignes directrices volontaires, Sécurité alimentaire et nutrition, Plaidoyer international",
+    pdfUrl: "/activites/liste-produits-cfs-2026.pdf",
+    description:
+      "Document de référence recensant les principaux produits et instruments normatifs du Comité de la sécurité alimentaire mondiale (CFS) : lignes directrices volontaires sur l'égalité des sexes et l'autonomisation des femmes (GEWGE), recommandations politiques pour réduire les inégalités en matière de sécurité alimentaire et de nutrition, collecte et utilisation des données SAN, engagement et emploi des jeunes dans les systèmes agricoles et alimentaires, agroécologie, gestion durable des forêts, rôle de l'élevage, connexion des petits exploitants aux marchés, eau, pertes et gaspillages alimentaires, pêche et aquaculture durables, protection sociale, volatilité des prix, régime foncier et investissement international, ainsi que les VGGT sur la gouvernance responsable des régimes fonciers, des pêcheries et des forêts.",
+    contexte:
+      "Cette liste est un outil de plaidoyer et de veille pour les organisations membres de l'Alliance : elle permet d'identifier les cadres internationaux mobilisables dans les revendications pour la souveraineté alimentaire dans la région MENA.",
+    resultats:
+      "Document de référence diffusé aux membres de l'Alliance en appui aux travaux des groupes et aux interventions dans les espaces internationaux.",
+    contenuComplet: null,
+  },
 ];
 
 export const activitesTypes = [
