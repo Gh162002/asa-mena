@@ -328,7 +328,7 @@ function MultiPdfViewer({ pdfs, couleur, titre }) {
       {/* En-tête */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem', flexWrap: 'wrap', gap: '0.75rem' }}>
         <h2 style={{ fontFamily: 'Playfair Display', fontSize: '1.2rem', color: 'var(--brun)', margin: 0 }}>
-          📄 Documents PDF — 3 langues
+          📄 Documents PDF — {pdfs.length} {pdfs.length > 1 ? 'langues' : 'langue'}
         </h2>
         <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
           <a href={active.url} target="_blank" rel="noopener noreferrer" style={{

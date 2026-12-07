@@ -117,6 +117,10 @@ export const activitesData = [
     groupeSlug: "jeunes",
     thematiques: "Souveraineté alimentaire, Justice climatique, Systèmes alimentaires, Résilience",
     pdfUrl: "/activites/de-quelle-resilience-groupe-jeunes.pdf",
+    pdfs: [
+      { langue: "Français / English", code: "fren", url: "/activites/de-quelle-resilience-groupe-jeunes.pdf", flag: "🌐" },
+      { langue: "العربية", code: "ar", url: "/activites/de-quelle-resilience-groupe-jeunes-ar.pdf", flag: "🇸🇦" },
+    ],
     description:
       "Le Groupe Jeunes de l'Alliance pour la Souveraineté Alimentaire MENA a produit une lecture critique des systèmes alimentaires et du concept de résilience. Ce texte analyse la situation en Tunisie, dans la région MENA et en Palestine, et appelle à une transformation profonde plutôt qu'à une simple adaptation aux crises.",
     contexte:
@@ -440,6 +444,29 @@ L'information fait partie de la capacité des communautés à trouver de la nour
       "Depuis près d'une décennie, Jemna est restée une idée singulière née de la terre et des récits des paysannes et paysans, confirmant qu'une autre relation aux terres publiques est possible. Malgré les sanctions, pressions, harcèlement judiciaire et projets de « privatisation familiale », l'expérience a poursuivi son chemin, devenant un phare pour les chercheuses et chercheurs en changement social et un symbole de restitution du droit.",
     resultats:
       "Solidarité totale exprimée avec Taher Tahri, les habitants de Jemna et toutes celles et ceux qui luttent pour que la terre devienne un espace de liberté et non un instrument de domination. « Jemna n'est pas une terre à évacuer, Jemna est une expérience à défendre. »",
+    contenuComplet: null,
+  },
+  {
+    id: 11,
+    titre: "Femmes rurales du bassin de la Medjerda en lutte pour la justice alimentaire",
+    date: "2026-11-20",
+    lieu: "Bassin de la Medjerda, Tunisie",
+    categorie: "Plaidoyer",
+    langue: "fr,ar",
+    groupesImpliques: "Groupe Jeunes ASA-MENA",
+    groupeSlug: "jeunes",
+    thematiques: "Souveraineté alimentaire, Femmes rurales, Eau, Justice alimentaire, Résilience",
+    pdfUrl: "/activites/femmes-rurales-medjerda-justice-alimentaire.pdf",
+    description:
+      "« Nous refusons une résilience qui nous condamne à survivre. » Témoignage soumis par le Groupe Jeunes de l'Alliance dans le cadre de l'appel du MSCPA à témoignages sur les systèmes alimentaires dits « résilients ». " +
+      "Basé sur une enquête de terrain auprès de 100 femmes rurales du bassin de la Medjerda (nord-ouest de la Tunisie), ce document dénonce l'instrumentalisation du concept de résilience pour normaliser les crises et déplacer la responsabilité vers les communautés, " +
+      "et formule au Comité de la sécurité alimentaire mondiale (CSA) des revendications ancrées dans les droits humains : reconnaissance des femmes rurales comme actrices des systèmes alimentaires, participation réelle aux décisions, lutte contre les sources structurelles de pollution et soutien à la transition agroécologique. Publié en français et en arabe.",
+    contexte:
+      "Dans le cadre des consultations du Mécanisme de la société civile et des peuples autochtones (MSCPA) sur les systèmes alimentaires « résilients », le Groupe Jeunes a fait le choix de partir du terrain : dans le bassin de la Medjerda, la résilience n'est pas un concept abstrait mais une réalité vécue au quotidien par des femmes qui assurent, souvent dans l'ombre, la continuité des systèmes alimentaires — agricultrices, mères, gestionnaires de l'eau et gardiennes de savoirs.",
+    resultats:
+      "Témoignage bilingue (français, arabe) soumis au processus du MSCPA. " +
+      "Constats de l'enquête : 89 % des femmes observent une dégradation de la qualité de l'eau, 87 % une pollution visible, 77 % dépendent de l'agriculture, 62 % sont exclues des espaces de gouvernance — tandis que 75 % sont prêtes à agir collectivement. " +
+      "Appel à reconnaître et protéger les formes de résilience déjà existantes plutôt que d'exiger des communautés une adaptation indéfinie aux crises.",
     contenuComplet: null,
   },
 ];
