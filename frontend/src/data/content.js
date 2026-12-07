@@ -116,7 +116,7 @@ export const activitesData = [
     groupesImpliques: "Groupe Jeunes ASA-MENA",
     groupeSlug: "jeunes",
     thematiques: "Souveraineté alimentaire, Justice climatique, Systèmes alimentaires, Résilience",
-    pdfUrl: "/activites/resilience-groupe-jeunes.pdf",
+    pdfUrl: "/activites/de-quelle-resilience-groupe-jeunes.pdf",
     description:
       "Le Groupe Jeunes de l'Alliance pour la Souveraineté Alimentaire MENA a produit une lecture critique des systèmes alimentaires et du concept de résilience. Ce texte analyse la situation en Tunisie, dans la région MENA et en Palestine, et appelle à une transformation profonde plutôt qu'à une simple adaptation aux crises.",
     contexte:
@@ -384,6 +384,62 @@ L'information fait partie de la capacité des communautés à trouver de la nour
       "Ses produits — négociés et adoptés par consensus — servent de références pour les politiques nationales et régionales. L'Alliance met cette liste à disposition de ses membres et alliés pour faciliter leur mobilisation dans les processus de plaidoyer relatifs à la gouvernance des systèmes alimentaires.",
     resultats:
       "Liste bilingue (arabe/français) des produits CFS diffusée aux membres et alliés de l'Alliance. Outil de référence pour préparer les interventions dans les espaces de plaidoyer internationaux et nationaux.",
+    contenuComplet: null,
+  },
+  {
+    id: 8,
+    titre: "Journée de l'Agriculture Tunisienne — Déclaration du 12 mai 2026",
+    date: "2026-05-12",
+    lieu: "Tunisie",
+    categorie: "Plaidoyer",
+    langue: "fr",
+    groupesImpliques: "Organisations paysannes et syndicales tunisiennes",
+    thematiques: "Souveraineté alimentaire, Réforme agraire, Terre, Droits des ouvriers agricoles",
+    pdfUrl: "/activites/journee-agriculture-tunisienne-2026.pdf",
+    description:
+      "Déclaration officielle publiée à l'occasion de la Journée de l'Agriculture Tunisienne, 12 mai 2026, date anniversaire de la récupération des terres agricoles des mains du colonialisme en 1964. " +
+      "Le texte dénonce l'emprise des lobbies sur les intrants et les circuits de commercialisation, l'abandon des petits agriculteurs et les conditions indignes des ouvriers et ouvrières agricoles, et affirme : « Pas de souveraineté alimentaire sans réforme agraire, et pas de réforme agraire sans souveraineté nationale. »",
+    contexte:
+      "Le 12 mai 1964, la Tunisie a récupéré ses terres agricoles des mains du colonialisme, mais cette récupération ne s'est jamais réellement concrétisée sur le terrain. Depuis les programmes d'ajustement structurel des années 1980, l'économie agricole s'est transformée en un marché livré au chaos, tandis que les terres domaniales sont devenues la proie des lobbies gravitant autour du pouvoir.",
+    resultats:
+      "La déclaration revendique une réforme agraire juste, le démantèlement des monopoles, une politique nationale face aux changements climatiques et la reconnaissance immédiate des droits des ouvriers et ouvrières agricoles.",
+    contenuComplet: null,
+  },
+  {
+    id: 9,
+    titre: "The Land Belongs to the Peasants — Soixante ans de mensonges sur l'« évacuation agricole »",
+    date: "2026-05-12",
+    lieu: "Tunisie",
+    categorie: "Publication",
+    langue: "en",
+    groupesImpliques: "Dr Abdallah Bensaad — Professeur d'enseignement agricole supérieur",
+    thematiques: "Terre, Réforme agraire, Colonialisme, Histoire agraire",
+    pdfUrl: "/activites/60-ans-evacuation-agricole-bensaad-en.pdf",
+    description:
+      "Document analytique publié à l'occasion du soixantième anniversaire de la loi du 12 mai 1964. L'auteur, Dr Abdallah Bensaad, démontre que la « tunisification » des terres s'est déroulée en quatre étapes — ventes volontaires, loi de 1959 jamais appliquée, achats financés par un prêt français, et fausse nationalisation de 1964 compensant les colons — et que les terres d'État sont passées de la spoliation coloniale à la spoliation mafieuse via les SMVDA.",
+    contexte:
+      "L'ouvrage situe la question agraire tunisienne dans le cadre théorique de la lutte des classes : qui possède la terre ? Qui la travaille ? Et en faveur de qui la plus-value est-elle extraite du sol et de la sueur du paysan ? Il revient notamment sur l'histoire du domaine d'Enfidha, point de départ du pillage colonial, et sur la confiscation de 1970 qui a transféré 40 % des terres d'État à la clientèle du régime.",
+    resultats:
+      "Document publié en anglais, à l'occasion du 60e anniversaire du 12 mai 1964, et diffusé dans les réseaux de l'Alliance.",
+    contenuComplet: null,
+  },
+  {
+    id: 10,
+    titre: "Déclaration de soutien à Jemna — La terre qui produit la justice",
+    date: "2026-01-26",
+    lieu: "Jemna, Tunisie — Oasis de Jemna",
+    categorie: "Plaidoyer",
+    langue: "ar,fr",
+    groupesImpliques: "Alliance pour la Souveraineté Alimentaire MENA",
+    thematiques: "Terre, Terres publiques, Souveraineté alimentaire, Économie alternative, Dignité",
+    pdfUrl: "/activites/declaration-jemna-2026-ar-fr.pdf",
+    description:
+      "Déclaration de l'Alliance en soutien à l'Association pour la protection des oasis de Jemna, visée par une procédure d'urgence intentée par le Ministère des Domaines de l'État pour évacuer la ferme et la remettre sous supervision étatique, avant le rendu du jugement attendu le 28 janvier 2026. " +
+      "La déclaration, publiée en arabe et en français, rappelle que Jemna n'est pas un simple terrain mais une expérience collective née de la lutte : une économie alternative qui fournit travail, dignité et services là où l'État a échoué pendant plus d'un demi-siècle.",
+    contexte:
+      "Depuis près d'une décennie, Jemna est restée une idée singulière née de la terre et des récits des paysannes et paysans, confirmant qu'une autre relation aux terres publiques est possible. Malgré les sanctions, pressions, harcèlement judiciaire et projets de « privatisation familiale », l'expérience a poursuivi son chemin, devenant un phare pour les chercheuses et chercheurs en changement social et un symbole de restitution du droit.",
+    resultats:
+      "Solidarité totale exprimée avec Taher Tahri, les habitants de Jemna et toutes celles et ceux qui luttent pour que la terre devienne un espace de liberté et non un instrument de domination. « Jemna n'est pas une terre à évacuer, Jemna est une expérience à défendre. »",
     contenuComplet: null,
   },
 ];
