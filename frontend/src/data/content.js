@@ -68,7 +68,15 @@ export const groupesTravail = [
     description: "Le Groupe Pêche promeut les droits et les intérêts des pêcheurs artisanaux et des communautés côtières.",
     descriptionComplete: "Le Groupe Pêche promeut les droits et les intérêts des pêcheurs artisanaux et des communautés côtières. Il agit pour la protection des ressources aquatiques, l'accès équitable aux zones de pêche, la préservation des savoirs traditionnels, la justice environnementale et la reconnaissance de la pêche artisanale comme pilier essentiel de la souveraineté alimentaire et des économies locales.",
     themes: ["Pêche artisanale", "Ressources aquatiques", "Savoirs traditionnels", "Justice environnementale", "Communautés côtières"],
-    images: ["/images/groupes/peche-1.jpeg"],
+    images: [
+      "/images/groupes/zrayeb-construction-zarba.jpg",
+      "/images/groupes/zrayeb-transport-barque.jpg",
+      "/images/groupes/zrayeb-pecheur-palmier.jpg",
+      "/images/groupes/zrayeb-poissons-recolte.jpg",
+      "/images/groupes/zrayeb-femmes-filet.jpg",
+      "/images/groupes/zrayeb-dreyen-crabes.jpg",
+      "/images/groupes/peche-1.jpeg",
+    ],
   },
   {
     id: 6,
@@ -449,6 +457,92 @@ L'information fait partie de la capacité des communautés à trouver de la nour
       "Constats de l'enquête : 89 % des femmes observent une dégradation de la qualité de l'eau, 87 % une pollution visible, 77 % dépendent de l'agriculture, 62 % sont exclues des espaces de gouvernance — tandis que 75 % sont prêtes à agir collectivement. " +
       "Appel à reconnaître et protéger les formes de résilience déjà existantes plutôt que d'exiger des communautés une adaptation indéfinie aux crises.",
     contenuComplet: null,
+  },
+  {
+    id: 12,
+    titre: "Les Zrayeb de Mellita : quand les palmiers nourrissent la mer",
+    date: "2026-10-22",
+    lieu: "Mellita, Djerba — Tunisie",
+    categorie: "Publication",
+    langue: "en",
+    groupesImpliques: "Groupe Pêche ASA-MENA",
+    groupeSlug: "peche",
+    auteure: "Hassiba Belghith",
+    thematiques: "Pêche artisanale, Patrimoine immatériel, Savoirs traditionnels, Souveraineté alimentaire, Communautés côtières",
+    articleUrl: "https://wffp-web.org/the-zrayeb-of-mellita-when-palm-trees-feed-the-sea/",
+    image: "/images/groupes/zrayeb-construction-zarba.jpg",
+    images: [
+      "/images/groupes/zrayeb-construction-zarba.jpg",
+      "/images/groupes/zrayeb-transport-barque.jpg",
+      "/images/groupes/zrayeb-pecheur-palmier.jpg",
+      "/images/groupes/zrayeb-poissons-recolte.jpg",
+      "/images/groupes/zrayeb-femmes-filet.jpg",
+      "/images/groupes/zrayeb-dreyen-crabes.jpg",
+    ],
+    description:
+      "À Mellita, sur la côte ouest de Djerba, la pêche commence bien avant que le poisson n'arrive à table. Elle commence dans les palmeraies, avec les palmes préparées avec soin, avec les savoir-faire acquis au fil des années et avec l'attention portée aux marées, aux courants et aux fonds marins. " +
+      "Article de Hassiba Belghith, spécialiste de l'écotourisme et militante pour la préservation du patrimoine naturel et immatériel, publié par le Forum mondial des peuples de la pêche (WFFP).",
+    contexte:
+      "Les zrayeb sont des installations de pêche fixe construites à partir de feuilles de palmier dattier — les jrida — dont l'agencement guide les poissons vers des passages débouchant sur des zones encloses appelées jertil, puis dans des nasses tressées appelées dreyen. " +
+      "Cette pratique relie deux environnements trop souvent traités séparément : la terre et la mer. Lorsque les palmeraies sont entretenues et que les palmes sont disponibles, le métier peut se perpétuer grâce aux savoir-faire transmis de génération en génération.",
+    resultats:
+      "Article publié par le WFFP (World Forum of Fisher Peoples) en octobre 2026. " +
+      "Mise en lumière du travail invisible des femmes dans la continuité de la pêche. " +
+      "Appel à reconnaître les droits des communautés à poursuivre leurs moyens de subsistance, à accéder aux ressources et à participer aux décisions qui façonneront l'avenir de leur littoral.",
+    contenuComplet:
+`**Les Zrayeb de Mellita : quand les palmiers nourrissent la mer**
+
+*Par Hassiba Belghith, spécialiste de l'écotourisme et militante pour la préservation du patrimoine naturel et immatériel — Alliance pour la Souveraineté Alimentaire MENA*
+
+*Publié par le Forum mondial des peuples de la pêche (WFFP) — 22 octobre 2026*
+
+---
+
+À Mellita, sur la côte ouest de Djerba, la pêche commence bien avant que le poisson n'arrive à table. Elle commence dans les palmeraies, avec les palmes préparées avec soin, avec les savoir-faire acquis au fil des années et avec l'attention portée aux marées, aux courants et aux fonds marins. Elle commence aussi avec une forme de connaissance qui ne se trouve dans aucun livre : la compréhension d'un lieu, de la façon dont il évolue, de ce qu'il peut donner et de ce qu'il ne peut plus offrir.
+
+**Les zrayeb sont construits sur cette connaissance**
+
+Ces installations de pêche fixe — une zarba au singulier — sont fabriquées à partir de feuilles de palmier dattier, appelées localement *jrida*. Leur agencement guide les poissons vers des passages débouchant sur des zones encloses appelées *jertil*, puis dans des nasses tressées appelées *dreyen* (drina au singulier). Rien dans ce processus n'est laissé au hasard. Il requiert une compréhension des eaux peu profondes, la capacité de lire les mouvements de la mer et la connaissance des déplacements des poissons. Il exige également de la dextérité pour préparer les matériaux, entretenir les installations et effectuer les réparations chaque fois que les conditions le demandent.
+
+Mais décrire les zrayeb comme une technique de pêche ne suffit pas. Ce serait comme décrire une maison en énumérant ses murs sans parler des gens qui y vivent.
+
+**Deux mondes, une seule pratique**
+
+Cette pratique de pêche relie deux environnements trop souvent traités séparément : la terre et la mer. Les palmiers fournissent une matière première indispensable, tandis que la mer impose le rythme et les limites de l'activité. Lorsque les palmeraies sont entretenues et que les palmes sont disponibles, le métier peut se perpétuer grâce aux savoir-faire transmis de génération en génération. Lorsque cette matière vient à manquer, tout un système de travail est fragilisé. Trouver des palmes peut devenir plus difficile et plus coûteux. Une pratique autrefois ancrée dans les ressources du paysage local devient alors de plus en plus dépendante de matériaux qui doivent être apportés d'ailleurs.
+
+Cette dépendance raconte une histoire plus large. Une tradition ne disparaît pas nécessairement parce que les gens l'ont abandonnée ou parce qu'elle est devenue inutile. Elle peut s'effacer parce que les conditions matérielles qui la rendaient possible ne sont plus en place.
+
+**Le travail invisible**
+
+Il y a une autre réalité derrière les zrayeb qui doit être reconnue : le travail. Chaque installation représente des heures de travail, d'entretien, de réparations et de savoir-faire qui ne peuvent s'acquérir en un seul jour. La pêche artisanale est souvent représentée à travers la figure du pêcheur en mer et du poisson ramené à terre. Pourtant, le travail ne s'arrête pas lorsque le pêcheur rentre ou lorsque la prise est débarquée. Les filets doivent être réparés, les nasses préparées, les installations entretenues, et le poisson manipulé, conservé ou cuisiné. Les femmes contribuent à cette continuité du travail, même si leur rôle reste largement invisible dans les récits sur la pêche.
+
+Ce sont aussi les gestes, les conversations, les habitudes et les mémoires à travers lesquels les connaissances se transmettent de génération en génération. Un savoir-faire traditionnel n'est pas seulement un ensemble d'informations qui peut être consigné dans un document. Il se développe à travers la pratique, l'observation et la capacité à reconnaître une situation, à s'adapter et à recommencer.
+
+**Un avenir sous tension**
+
+À Mellita, cette continuité est menacée. Les pêcheurs font face à des captures qui peuvent être réduites, des revenus incertains et des pressions croissantes sur l'environnement marin. La pollution, la dégradation des fonds marins, les changements dans la présence des espèces marines et la prolifération du crabe bleu invasif figurent parmi les préoccupations signalées dans la région. L'usage touristique du littoral crée des tensions supplémentaires lorsque les excursions en bateau, les jet-skis et d'autres activités occupent des espaces dont les pêcheurs ont besoin pour exercer leur métier.
+
+Ces difficultés sont interdépendantes. Lorsque les revenus deviennent insuffisants, il est plus difficile de consacrer du temps à l'entretien des installations ou d'encourager les jeunes à apprendre un métier dont l'avenir semble incertain.
+
+C'est là que les zrayeb nous obligent à poser une question qui dépasse largement Mellita : **que signifie protéger un patrimoine vivant si les personnes qui le font vivre ne peuvent plus en vivre ?**
+
+**Patrimoine vivant ou spectacle touristique ?**
+
+Les installations peuvent être photographiées, les témoignages collectés, les techniques filmées et les zrayeb présentés comme une curiosité culturelle. Ils peuvent même être intégrés dans des itinéraires touristiques et montrés à des visiteurs désireux de découvrir une autre façon de vivre avec la mer. Mais rien de tout cela ne garantit que la pêche continuera. Le patrimoine vivant ne peut être préservé uniquement dans des archives, des expositions ou des images. Il perdure lorsque les personnes qui le détiennent peuvent continuer leur travail dans des conditions décentes, accéder aux ressources dont elles dépendent et décider de ce qu'elles souhaitent transmettre.
+
+Nous devons donc nous méfier d'une forme de conservation qui préserve les zrayeb en apparence tout en condamnant la pratique de pêche qui leur donne sens.
+
+**La souveraineté alimentaire, c'est aussi ça**
+
+Pour les organisations qui défendent les droits des pêcheurs artisanaux, Mellita rappelle que la souveraineté alimentaire ne peut se réduire à la quantité de poisson disponible. Elle concerne aussi le droit des communautés à poursuivre leurs moyens de subsistance, à accéder aux ressources, à transmettre leurs pratiques et à participer aux décisions qui façonneront l'avenir de leur littoral. Elle suppose la reconnaissance du travail des femmes, qui assure la continuité de la pêche, et de réelles perspectives pour les jeunes d'envisager un avenir dans cette activité plutôt que de la voir comme un héritage voué à disparaître.
+
+Les zrayeb n'ont pas besoin d'être transformés en symbole parfait d'une harmonie ancestrale entre les hommes et la nature. Ils racontent une histoire plus concrète, faite de travail, de dépendance aux ressources naturelles, d'adaptation et d'épreuves. Ils ne sont ni une solution miracle aux crises écologiques ni une relique sans avenir. Ils sont une pratique vivante, maintenue par des personnes qui ont besoin de conditions réelles pour la faire vivre.
+
+À Mellita, défendre les zrayeb, c'est donc défendre bien plus qu'une technique de pêche ou une tradition djerbienne. C'est défendre la capacité d'une communauté à rester présente sur son littoral d'une manière qui dépasse les souvenirs, les photographies et les brochures touristiques.
+
+— **Hassiba Belghith**
+*Spécialiste de l'écotourisme et militante pour la préservation du patrimoine naturel et immatériel*
+*Alliance pour la Souveraineté Alimentaire MENA — Groupe Pêche*`,
   },
 ];
 

@@ -139,6 +139,15 @@ export default function Activites() {
                             📄 Lire →
                           </span>
                         )}
+                        {!a.pdfUrl && a.articleUrl && (
+                          <span style={{
+                            fontSize: '0.78rem', color: c.color, fontWeight: 700,
+                            background: `${c.color}12`, border: `1px solid ${c.color}44`,
+                            padding: '3px 10px', borderRadius: '6px',
+                          }}>
+                            🌐 Article →
+                          </span>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -169,14 +178,26 @@ export function ActiviteDetail() {
   function renderContenu(text) {
     if (!text) return null;
     return text.split('\n\n').map((bloc, i) => {
-      if (bloc.startsWith('**') && bloc.endsWith('**')) {
+      // Séparateur horizontal
+      if (bloc.trim() === '---') {
+        return <hr key={i} style={{ border: 'none', borderTop: '1px solid #e5e7eb', margin: '1.5rem 0' }} />;
+      }
+      // Titre seul entre **
+      if (bloc.startsWith('**') && bloc.endsWith('**') && !bloc.slice(2, -2).includes('\n')) {
         return <h3 key={i} style={{ fontFamily: 'Playfair Display', fontSize: '1.15rem', color: 'var(--brun)', margin: '1.75rem 0 0.5rem' }}>{bloc.replace(/\*\*/g, '')}</h3>;
       }
-      // Gras inline
-      const parts = bloc.split(/\*\*(.*?)\*\*/g);
+      // Italique seul (intro / signature)
+      if (bloc.startsWith('*') && bloc.endsWith('*') && !bloc.slice(1, -1).includes('**')) {
+        return <p key={i} style={{ fontSize: '0.92rem', lineHeight: 1.85, color: '#6b7280', fontStyle: 'italic', marginBottom: '0.25rem' }}>{bloc.slice(1, -1)}</p>;
+      }
+      // Gras inline + italique inline
+      const parts = bloc.split(/(\*\*.*?\*\*)/g);
       return (
         <p key={i} style={{ fontSize: '1rem', lineHeight: 1.95, color: 'var(--texte)', marginBottom: '0.25rem' }}>
-          {parts.map((p, j) => j % 2 === 1 ? <strong key={j}>{p}</strong> : p)}
+          {parts.map((p, j) => {
+            if (p.startsWith('**') && p.endsWith('**')) return <strong key={j}>{p.slice(2, -2)}</strong>;
+            return p;
+          })}
         </p>
       );
     });
@@ -217,8 +238,30 @@ export function ActiviteDetail() {
             <p style={{ fontSize: '0.97rem', lineHeight: 1.85, color: 'var(--texte)' }}>{activite.description}</p>
           </div>
 
+          {/* ── Auteure (si présente) ── */}
+          {activite.auteure && (
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', background: `${c.color}10`, border: `1px solid ${c.color}30`, borderRadius: '10px', padding: '0.9rem 1.5rem', marginBottom: '1.75rem', flexWrap: 'wrap' }}>
+              <span style={{ fontSize: '1.4rem' }}>✍️</span>
+              <div style={{ flexGrow: 1 }}>
+                <div style={{ fontSize: '0.72rem', fontWeight: 700, color: c.color, textTransform: 'uppercase', letterSpacing: '0.08em' }}>Auteure</div>
+                <div style={{ fontSize: '0.95rem', fontWeight: 600, color: 'var(--brun)' }}>{activite.auteure}</div>
+              </div>
+              {activite.articleUrl && (
+                <a href={activite.articleUrl} target="_blank" rel="noopener noreferrer"
+                  style={{ display: 'inline-flex', alignItems: 'center', gap: '5px', padding: '0.5rem 1.1rem', borderRadius: '8px', background: c.color, color: 'white', fontSize: '0.82rem', fontWeight: 700, textDecoration: 'none' }}>
+                  🌐 Article original (WFFP)
+                </a>
+              )}
+            </div>
+          )}
+
+          {/* ── Galerie photos (article avec images) ── */}
+          {activite.images?.length > 0 && !activite.pdfUrl && (
+            <ArticleGalerie images={activite.images} titre={activite.titre} couleur={c.color} />
+          )}
+
           {/* ── Image / Flyer (sans PDF) ── */}
-          {activite.image && !activite.pdfUrl && (
+          {activite.image && !activite.pdfUrl && !activite.images && (
             <div style={{ background: 'white', borderRadius: '12px', overflow: 'hidden', boxShadow: '0 2px 16px rgba(0,0,0,0.06)', marginBottom: '1.75rem', borderTop: `3px solid ${c.color}` }}>
               <div style={{ display: 'flex', justifyContent: 'center', padding: '2rem' }}>
                 <img
@@ -290,6 +333,16 @@ export function ActiviteDetail() {
             )
           )}
 
+          {/* ── Contenu complet (article long) ── */}
+          {activite.contenuComplet && (
+            <div style={{ background: 'white', borderRadius: '12px', padding: '2rem 2.5rem', boxShadow: '0 2px 16px rgba(0,0,0,0.06)', marginBottom: '1.75rem', borderTop: `3px solid ${c.color}` }}>
+              <h2 style={{ fontFamily: 'Playfair Display', fontSize: '1.2rem', color: 'var(--brun)', marginBottom: '1.5rem' }}>📖 Contenu de l'article</h2>
+              <div style={{ borderLeft: `3px solid ${c.color}44`, paddingLeft: '1.25rem' }}>
+                {renderContenu(activite.contenuComplet)}
+              </div>
+            </div>
+          )}
+
           {/* Thématiques */}
           {activite.thematiques && (
             <div style={{ background: 'white', borderRadius: '12px', padding: '1.5rem 2rem', marginBottom: '1.75rem', boxShadow: '0 2px 12px rgba(0,0,0,0.05)' }}>
@@ -313,6 +366,66 @@ export function ActiviteDetail() {
           </Link>
         </div>
       </section>
+    </div>
+  );
+}
+
+/* ─── Composant galerie d'article (photos avec lightbox) ───────────────────── */
+function ArticleGalerie({ images, titre, couleur }) {
+  const [lightbox, setLightbox] = useState(null);
+  return (
+    <>
+      <div style={{ background: 'white', borderRadius: '12px', padding: '2rem 2.5rem', boxShadow: '0 2px 16px rgba(0,0,0,0.06)', marginBottom: '1.75rem', borderTop: `3px solid ${couleur}` }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: '1.25rem' }}>
+          <h2 style={{ fontFamily: 'Playfair Display', fontSize: '1.2rem', color: 'var(--brun)', margin: 0 }}>📸 Galerie photos</h2>
+          <span style={{ marginLeft: 'auto', fontSize: '0.75rem', color: '#9ca3af', fontStyle: 'italic' }}>Cliquez pour agrandir</span>
+        </div>
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(3, 1fr)',
+          gap: 8,
+        }}>
+          {images.map((img, i) => (
+            <ArticleGalerieItem key={i} img={img} titre={titre} i={i} total={images.length} couleur={couleur} onClick={() => setLightbox(i)} />
+          ))}
+        </div>
+      </div>
+
+      {/* Lightbox */}
+      {lightbox !== null && (
+        <div onClick={() => setLightbox(null)} style={{ position: 'fixed', inset: 0, zIndex: 9999, background: 'rgba(0,0,0,0.93)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '2rem' }}>
+          <button onClick={() => setLightbox(null)} style={{ position: 'absolute', top: 20, right: 20, background: 'rgba(255,255,255,0.12)', color: 'white', border: 'none', borderRadius: '50%', width: 44, height: 44, fontSize: '1.2rem', cursor: 'pointer' }}>✕</button>
+          {lightbox > 0 && <button onClick={e => { e.stopPropagation(); setLightbox(lightbox - 1); }} style={{ position: 'absolute', left: 20, top: '50%', transform: 'translateY(-50%)', background: 'rgba(255,255,255,0.12)', color: 'white', border: 'none', borderRadius: '50%', width: 52, height: 52, fontSize: '1.6rem', cursor: 'pointer' }}>‹</button>}
+          <img src={images[lightbox]} alt={`${titre} ${lightbox + 1}`} onClick={e => e.stopPropagation()} style={{ maxWidth: '88vw', maxHeight: '88vh', objectFit: 'contain', borderRadius: 12, boxShadow: '0 0 80px rgba(0,0,0,0.6)' }} />
+          {lightbox < images.length - 1 && <button onClick={e => { e.stopPropagation(); setLightbox(lightbox + 1); }} style={{ position: 'absolute', right: 20, top: '50%', transform: 'translateY(-50%)', background: 'rgba(255,255,255,0.12)', color: 'white', border: 'none', borderRadius: '50%', width: 52, height: 52, fontSize: '1.6rem', cursor: 'pointer' }}>›</button>}
+          <div style={{ position: 'absolute', bottom: 20, left: '50%', transform: 'translateX(-50%)', color: 'rgba(255,255,255,0.6)', fontSize: '0.85rem' }}>{lightbox + 1} / {images.length}</div>
+        </div>
+      )}
+    </>
+  );
+}
+
+function ArticleGalerieItem({ img, titre, i, total, couleur, onClick }) {
+  const [hov, setHov] = useState(false);
+  const isFirst = i === 0;
+  return (
+    <div
+      onClick={onClick}
+      onMouseEnter={() => setHov(true)}
+      onMouseLeave={() => setHov(false)}
+      style={{
+        borderRadius: 8, overflow: 'hidden', cursor: 'zoom-in',
+        aspectRatio: isFirst && total >= 3 ? '16/9' : '4/3',
+        gridColumn: isFirst && total >= 3 ? 'span 2' : 'span 1',
+        position: 'relative',
+        boxShadow: hov ? '0 8px 28px rgba(0,0,0,0.2)' : '0 2px 8px rgba(0,0,0,0.08)',
+        transition: 'box-shadow 0.25s',
+      }}
+    >
+      <img src={img} alt={`${titre} ${i + 1}`} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', transform: hov ? 'scale(1.04)' : 'scale(1)', transition: 'transform 0.4s ease' }} />
+      <div style={{ position: 'absolute', inset: 0, background: hov ? 'rgba(0,0,0,0.22)' : 'rgba(0,0,0,0)', transition: 'background 0.25s', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <span style={{ color: 'white', fontSize: '1.6rem', opacity: hov ? 1 : 0, transition: 'opacity 0.2s', filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.5))' }}>🔍</span>
+      </div>
     </div>
   );
 }
