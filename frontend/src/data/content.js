@@ -592,10 +592,14 @@ Les zrayeb n'ont pas besoin d'être transformés en symbole parfait d'une harmon
     date: "2026-12-01",
     lieu: "Rome, Italie — Siège de la FAO (cadre mondial)",
     categorie: "Publication",
-    langue: "fr",
+    langue: "fr,ar",
     groupesImpliques: "Alliance pour la Souveraineté Alimentaire MENA",
     thematiques: "Gouvernance alimentaire mondiale, Lignes directrices volontaires, Sécurité alimentaire et nutrition, Plaidoyer international",
     pdfUrl: "/activites/liste-produits-cfs-2026.pdf",
+    pdfs: [
+      { langue: "Français", code: "fr", url: "/activites/liste-produits-cfs-2026.pdf", flag: "🇫🇷" },
+      { langue: "العربية", code: "ar", url: "/activites/liste-produits-cfs.pdf", flag: "🇸🇦" },
+    ],
     description:
       "Document de référence recensant les principaux produits et instruments normatifs du Comité de la sécurité alimentaire mondiale (CFS) : lignes directrices volontaires sur l'égalité des sexes et l'autonomisation des femmes (GEWGE), recommandations politiques pour réduire les inégalités en matière de sécurité alimentaire et de nutrition, collecte et utilisation des données SAN, engagement et emploi des jeunes dans les systèmes agricoles et alimentaires, agroécologie, gestion durable des forêts, rôle de l'élevage, connexion des petits exploitants aux marchés, eau, pertes et gaspillages alimentaires, pêche et aquaculture durables, protection sociale, volatilité des prix, régime foncier et investissement international, ainsi que les VGGT sur la gouvernance responsable des régimes fonciers, des pêcheries et des forêts.",
     contexte:
