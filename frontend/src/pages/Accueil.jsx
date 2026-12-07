@@ -7,6 +7,7 @@ const heroImages = [
   { src: '/images/hero/3.jpeg', position: 'center' },
   { src: '/images/hero/4.jpeg', position: 'center' },
   { src: '/images/hero/5.jpeg', position: 'center' },
+  { src: '/images/hero/6.jpeg', position: 'center' },
   { src: '/images/webinar.jpg', position: 'top' },
 ];
 
